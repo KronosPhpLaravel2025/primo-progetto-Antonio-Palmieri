@@ -1,0 +1,11 @@
+<?php
+
+Route::get ('contatti', function ()
+{
+    return 'mandami un messaggio';
+});
+
+Route::get('profilo/{name}', function ($name){
+    return 'mandsmi un messaggio sono' . $name;
+}
+);
